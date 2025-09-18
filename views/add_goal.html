@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <h4 class="header-blue">Add New Goal</h4>
+    <form method="POST" action="{{ url_for('add_goal') }}">
+        <div class="input-field">
+            <input id="goal_name" name="goal_name" type="text" required>
+            <label for="goal_name">Goal Name</label>
+        </div>
+        <div class="input-field">
+            <input id="goal_amount" name="goal_amount" type="number" required>
+            <label for="goal_amount">Target Amount</label>
+        </div>
+        <div class="input-field">
+            <input id="goal_date" name="goal_date" type="date" required>
+            <label for="goal_date">Target Date</label>
+        </div>
+        <button class="btn blue-btn" type="submit">Create Goal</button>
+    </form>
+</div>
+{% endblock %}
